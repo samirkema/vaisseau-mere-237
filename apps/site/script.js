@@ -113,6 +113,17 @@ const artistes = {
       `C'est à travers son projet conceptuel <strong>G-LUV</strong>, massivement partagé sur Audiomack sous l'étendard d'OFFISKY, qu'il pose les fondations de son identité : un alliage de sonorités "lovers" et de récit du quotidien qui a immédiatement séduit une communauté de passionnés.`,
       `Izis s'illustre également par sa capacité à sublimer les univers de ses pairs lors de collaborations marquantes — notamment aux côtés de Dydy09 sur <strong>LOVE & STREET</strong> et <strong>COMPATIBLE</strong>, issu du projet Code Pin. Toujours en quête d'innovation et de renouvellement esthétique, sa détermination témoigne de sa volonté à repousser les frontières musicales.`
     ]
+  },
+  remybeta: {
+    photo: '<img src="images/remybeta.jpg" alt="Remy Beta">',
+    nom: 'Remy Beta',
+    genre: 'Rap · Street-culture · Cameroun',
+    communaute: 'LA MANGUE NOIR',
+    bio: [
+      `Quand le bitume de Douala cherche sa voix, elle résonne depuis les ruelles de New-Bell. Remy Beta, artiste derrière le mouvement <strong>LA MANGUE NOIR</strong>, n'est pas là pour faire du surplace — il est là pour kicker le rap camerounais avec la précision d'un sniper et l'énergie mboa.`,
+      `Artiste brut, il s'impose comme la voix du <strong>NEWBELLOIS GANGSTA</strong>. Loin des refrains lisses, Remy Beta livre une street-culture pure, rythmée par des punchlines lourdes et un égotrip aiguisé qui ne laisse aucune chance à la concurrence. De ses clips sombres et électriques comme <strong>Mon CV</strong> jusqu'aux ambiances nocturnes et froides de <strong>3h Du Matin</strong>, il découpe chaque prod avec la dalle de ceux qui veulent tout rafler.`,
+      `Son premier projet majeur, <strong>NEWBELLOIS GANGSTA VOL1</strong>, pose les bases d'un empire musical en pleine expansion. Entre flows découpés à la machette et réalité de la rue, Remy Beta ne triche pas : il rappe le quotidien, la niaque et le respect qui s'arrache au micro.`
+    ]
   }
 };
 
