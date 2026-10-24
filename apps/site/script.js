@@ -185,3 +185,21 @@ reveals.forEach(el => {
   el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
   revealObserver.observe(el);
 });
+
+// Apparition douce des blocs au scroll (mobile uniquement)
+if ('IntersectionObserver' in window
+  && window.matchMedia('(max-width: 768px)').matches
+  && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.section-label, .section-title, .about-text, .about-visual, .service-card, .services-cta, .boutique-intro, .boutique-more, .contact-left, .contact-form, .shop-hero-content, .shop-services-banner').forEach(el => {
+    el.classList.add('reveal');
+    revealObserver.observe(el);
+  });
+}
