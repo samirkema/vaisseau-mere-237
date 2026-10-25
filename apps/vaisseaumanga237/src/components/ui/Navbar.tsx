@@ -7,7 +7,7 @@ export async function Navbar() {
   const isNft = profile?.subscription_tier === 'nft';
 
   return (
-    <nav style={{
+    <nav className="vm-nav" style={{
       background: '#111',
       borderBottom: '2px solid rgba(249,115,22,0.3)',
       boxShadow: '0 0 15px rgba(249,115,22,0.1)',
@@ -15,7 +15,7 @@ export async function Navbar() {
       top: 0,
       zIndex: 40,
     }}>
-      <div style={{
+      <div className="vm-nav-inner" style={{
         maxWidth: '1200px',
         margin: '0 auto',
         padding: '0 20px',
@@ -24,7 +24,7 @@ export async function Navbar() {
         alignItems: 'center',
         justifyContent: 'space-between',
       }}>
-        <Link href="/" style={{
+        <Link href="/" className="vm-brand" style={{
           fontWeight: 'bold',
           fontSize: '1.1rem',
           color: '#f97316',
@@ -35,7 +35,10 @@ export async function Navbar() {
           VAISSEAU MANGA 237
         </Link>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '24px', fontSize: '0.875rem' }}>
+        <input type="checkbox" id="vm-nav-toggle" className="vm-nav-toggle" aria-label="Ouvrir le menu" />
+        <label htmlFor="vm-nav-toggle" className="vm-burger" aria-hidden="true"><span /><span /></label>
+
+        <div className="vm-nav-links" style={{ display: 'flex', alignItems: 'center', gap: '24px', fontSize: '0.875rem' }}>
           <Link href="/galerie" style={{ color: '#aaa', textDecoration: 'none' }}
             className="hover:text-white transition-colors">Découvrez nos travaux</Link>
           <Link href="/aide" style={{ color: '#aaa', textDecoration: 'none' }}
@@ -64,7 +67,7 @@ export async function Navbar() {
             <>
               <Link href="/auth/login" style={{ color: '#aaa', textDecoration: 'none' }}
                 className="hover:text-white transition-colors">Connexion</Link>
-              <Link href="/auth/register" style={{
+              <Link href="/auth/register" className="vm-nav-cta" style={{
                 background: 'transparent',
                 border: '1.5px solid #f97316',
                 color: '#f97316',

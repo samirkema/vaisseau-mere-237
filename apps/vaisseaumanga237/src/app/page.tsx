@@ -39,7 +39,7 @@ async function CatalogueSection({ kind, label, icon, q }: {
 
   return (
     <section>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
+      <div className="vm-row-head" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
         <h2 style={{ fontSize: '1rem', fontWeight: 700, color: '#fff', letterSpacing: '1px' }}>
           {icon} {label}
         </h2>
@@ -47,7 +47,7 @@ async function CatalogueSection({ kind, label, icon, q }: {
           Voir tout →
         </Link>
       </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(130px, 1fr))', gap: '12px' }}>
+      <div className="vm-works-row" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(130px, 1fr))', gap: '12px' }}>
         {list.map((work) => <WorkCard key={work.id} work={work} />)}
       </div>
     </section>
@@ -74,7 +74,7 @@ async function SearchResults({ q }: { q: string }) {
       <h2 style={{ fontSize: '1rem', fontWeight: 700, color: '#fff', marginBottom: '16px' }}>
         {works.length} résultat{works.length > 1 ? 's' : ''} pour «{q}»
       </h2>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(130px, 1fr))', gap: '12px' }}>
+      <div className="vm-works-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(130px, 1fr))', gap: '12px' }}>
         {works.map((work) => <WorkCard key={work.id} work={work} />)}
       </div>
     </section>
@@ -109,14 +109,14 @@ export default async function HomePage({
         .search-input:focus { border-color: rgba(249,115,22,0.5) !important; box-shadow: 0 0 12px rgba(249,115,22,0.1); }
       `}</style>
 
-      <div style={{ background: '#000', minHeight: '100vh' }}>
+      <div className="vm-page" style={{ background: '#000', minHeight: '100vh' }}>
 
         {/* ── HERO ── */}
-        <div style={{ textAlign: 'center', padding: '70px 20px 56px' }}>
+        <div className="vm-hero" style={{ textAlign: 'center', padding: '70px 20px 56px' }}>
           <p style={{ color: '#333', fontSize: '0.75rem', letterSpacing: '4px', textTransform: 'uppercase', marginBottom: '16px' }}>
             Streaming · Tableaux · Manga
           </p>
-          <h1 style={{
+          <h1 className="vm-hero-title" style={{
             fontSize: 'clamp(2rem, 5vw, 3rem)',
             letterSpacing: '6px',
             color: '#f97316',
@@ -132,8 +132,8 @@ export default async function HomePage({
         </div>
 
         {/* ── GRILLE D'ACTIONS (4 CARTES) ── */}
-        <div style={{ maxWidth: '1050px', margin: '0 auto', padding: '0 20px 72px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
+        <div className="vm-actions" style={{ maxWidth: '1050px', margin: '0 auto', padding: '0 20px 72px' }}>
+          <div className="vm-actions-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
 
             {ACTIONS.map((box) => {
               const locked = box.requiresSub && !isNft;
@@ -208,7 +208,7 @@ export default async function HomePage({
         </div>
 
         {/* ── CATALOGUE ── */}
-        <div style={{ borderTop: '1px solid #111', padding: '60px 20px 80px' }}>
+        <div className="vm-catalogue" style={{ borderTop: '1px solid #111', padding: '60px 20px 80px' }}>
           <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
 
             <div style={{ textAlign: 'center', marginBottom: '40px' }}>

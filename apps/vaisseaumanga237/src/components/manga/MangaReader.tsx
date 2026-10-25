@@ -180,6 +180,7 @@ function PageReader({
   const [current, setCurrent] = useState(Math.max(1, Math.min(initialPage, pages.length)));
   const saveProgress = useSaveProgress(workId);
   const total = pages.length;
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   const goTo = useCallback(
     (page: number) => {
@@ -203,6 +204,21 @@ function PageReader({
 
   const url = pages[current - 1];
 
+  // Balayage tactile : gauche = page suivante, droite = page précédente
+  const onTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touchStart.current = { x: t.clientX, y: t.clientY };
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStart.current;
+    touchStart.current = null;
+    if (!start) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 2) goTo(current + (dx < 0 ? 1 : -1));
+  };
+
   const maxWClass = MAX_WIDTHS[displayConfig?.maxWidth ?? 'medium'];
 
   return (
@@ -211,7 +227,7 @@ function PageReader({
       style={resolveReaderStyle(displayConfig)}
     >
       {/* Barre de navigation */}
-      <div className="sticky top-14 z-30 w-full bg-gray-900/90 backdrop-blur-sm flex items-center justify-between px-4 py-2 text-sm text-gray-300">
+      <div className="vm-reader-bar sticky top-14 z-30 w-full bg-gray-900/90 backdrop-blur-sm flex items-center justify-between px-4 py-2 text-sm text-gray-300">
         <button
           onClick={() => goTo(current - 1)}
           disabled={current === 1}
@@ -220,7 +236,7 @@ function PageReader({
         >
           ← Préc.
         </button>
-        <span className="tabular-nums" style={{ color: 'var(--reader-accent, #d1d5db)' }}>
+        <span className="vm-reader-title tabular-nums" style={{ color: 'var(--reader-accent, #d1d5db)' }}>
           {title} — {current} / {total}
         </span>
         <button
@@ -234,7 +250,11 @@ function PageReader({
       </div>
 
       {/* Page courante */}
-      <div className={`w-full ${maxWClass} px-0 py-0 flex-1 flex items-start justify-center`}>
+      <div
+        className={`w-full ${maxWClass} px-0 py-0 flex-1 flex items-start justify-center`}
+        onTouchStart={onTouchStart}
+        onTouchEnd={onTouchEnd}
+      >
         <Image
           src={url}
           alt={`${title} — page ${current}`}
@@ -247,12 +267,12 @@ function PageReader({
       </div>
 
       {/* Navigation bas */}
-      <div className="flex gap-4 py-6">
+      <div className="vm-reader-foot flex gap-4 py-6">
         <button
           onClick={() => goTo(current - 1)}
           disabled={current === 1}
           aria-label="Page précédente"
-          className="px-5 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+          className="vm-reader-btn px-5 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
         >
           ← Préc.
         </button>
@@ -260,7 +280,7 @@ function PageReader({
           onClick={() => goTo(current + 1)}
           disabled={current === total}
           aria-label="Page suivante"
-          className="px-5 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+          className="vm-reader-btn px-5 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
         >
           Suiv. →
         </button>

@@ -58,10 +58,10 @@ export default function GaleriePage() {
         }
       `}</style>
 
-      <div style={{ background: '#000', minHeight: '100vh', padding: '60px 20px 90px', fontFamily: "'Segoe UI', sans-serif" }}>
+      <div className="vm-gallery" style={{ background: '#000', minHeight: '100vh', padding: '60px 20px 90px', fontFamily: "'Segoe UI', sans-serif" }}>
 
         {/* ── EN-TÊTE PRINCIPAL ── */}
-        <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 60px' }}>
+        <div className="vm-gallery-head" style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 60px' }}>
           
           <div style={{
             display: 'inline-flex',

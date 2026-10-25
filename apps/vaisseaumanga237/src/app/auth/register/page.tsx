@@ -10,7 +10,7 @@ export default function RegisterPage() {
           <h1 style={{ fontSize: '1.5rem', fontWeight: 700, color: '#fff', marginBottom: '6px', letterSpacing: '1px' }}>Créer un compte</h1>
           <p style={{ color: '#555', fontSize: '0.875rem' }}>Rejoignez la communauté Vaisseau Manga 237</p>
         </div>
-        <div style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
+        <div className="vm-auth-card" style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
           <RegisterForm />
         </div>
       </div>

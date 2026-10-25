@@ -2,12 +2,12 @@ import Link from 'next/link';
 
 export function Footer() {
   return (
-    <footer style={{
+    <footer className="vm-footer" style={{
       borderTop: '1px solid #1a1a1a',
       padding: '28px 20px',
       textAlign: 'center',
     }}>
-      <div style={{
+      <div className="vm-footer-links" style={{
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',

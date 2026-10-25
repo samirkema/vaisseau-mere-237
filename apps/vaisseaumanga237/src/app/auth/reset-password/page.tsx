@@ -41,7 +41,7 @@ export default function ResetPasswordPage() {
           </p>
         </div>
 
-        <div style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
+        <div className="vm-auth-card" style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
           {sent ? (
             <div style={{ textAlign: 'center' }}>
               <p style={{ color: '#f97316', fontWeight: 600, marginBottom: '8px' }}>Email envoyé !</p>

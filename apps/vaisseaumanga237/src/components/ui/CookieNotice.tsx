@@ -19,7 +19,7 @@ export function CookieNotice() {
   if (!visible) return null;
 
   return (
-    <div style={{
+    <div className="vm-cookie" style={{
       position: 'fixed',
       bottom: 0,
       left: 0,
@@ -41,6 +41,7 @@ export function CookieNotice() {
       </p>
       <button
         onClick={dismiss}
+        className="vm-cookie-btn"
         style={{
           background: 'transparent',
           border: '1.5px solid #f97316',

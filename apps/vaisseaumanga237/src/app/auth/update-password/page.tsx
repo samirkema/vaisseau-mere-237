@@ -52,7 +52,7 @@ export default function UpdatePasswordPage() {
           </p>
         </div>
 
-        <div style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
+        <div className="vm-auth-card" style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '16px', padding: '32px' }}>
           {toast && <Toast message={toast.message} type={toast.type} onClose={hide} />}
 
           <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
