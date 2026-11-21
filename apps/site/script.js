@@ -91,16 +91,20 @@ const artistes = {
   lemartien: {
     photo: '<img src="images/martial.png" alt="Le Martien 237">',
     nom: 'Le Martien 237',
-    genre: 'Direction Artistique · Graphisme · Photographie · Cameroun',
+    genre: 'Photographie · Design Graphique · Direction Artistique · Cameroun',
     communaute: null,
     bio: [
-      `Derrière l'alias <strong>LE MARTIEN 237</strong> se cache un esprit créatif, designer graphique, photographe et directeur artistique basé au Cameroun. Il est l'un des visages de cette nouvelle génération de créateurs qui redéfinissent l'identité visuelle de la culture afro-urbaine.`,
-      `Spécialisé dans le branding musical et la conception d'univers immersif, il traduit les vibrations sonores en images percutantes. Son travail phare sur les pochettes d'albums d'artistes montants tels que Dydy09 ou Mr Kof témoigne d'une signature unique.`,
-      `Pour Le Martien 237, une image ne doit pas seulement illustrer — elle doit raconter une histoire, bousculer les codes et capturer l'essence d'une époque. Voyageant entre photographie texturée et graphisme d'avant-garde, il connecte le Cameroun au reste du monde à travers un objectif résolument tourné vers l'avenir.`
+      `Derrière l'alias <strong>LE MARTIEN 237</strong> se cache Ngakam Fasseu Martial, esprit créatif, designer graphique, photographe et directeur artistique basé au Cameroun. Né le 3 janvier 2000, il décroche un Brevet de Technicien en maintenance et installation des systèmes électroniques en 2018, puis un BTS en mécatronique en 2022.`,
+      `Passionné de photographie, de design graphique et de Hip-Hop depuis l'adolescence, il fait un choix radical la même année : il quitte sa licence professionnelle pour apprendre la photo et le design en autodidacte, avec une ambition claire — devenir directeur artistique. Dès 2023, il s'impose comme l'un des visages de cette nouvelle génération de créateurs qui redéfinissent l'identité visuelle de la culture afro-urbaine.`,
+      `Spécialisé dans le branding musical et la conception d'univers immersifs, il traduit les vibrations sonores en images percutantes, pour que le son et l'image résonnent ensemble. Pochettes, typographies et logos : son travail pour Dydy09 (<strong>CODE PIN</strong>, <strong>REMISE EN FORME</strong>), Mr Kof (<strong>WITCHCRAFT HOUSE — DESIRE ROOM</strong>, logo <strong>MAGIC BLOC</strong>), IZIS 27 ou Remy Béta (logo <strong>MANGUE NOIRE</strong>) témoigne d'une signature unique.`,
+      `Pour Le Martien 237, une image ne doit pas seulement illustrer — elle doit raconter une histoire, bousculer les codes et capturer l'essence d'une époque. Désormais entièrement consacré à l'art, il ouvre son objectif aux faits sociaux, à la vie des gens et à la nature, comme avec sa série <strong>NEW-BELL SOUTHSIDE</strong> (2026). Son approche nous rappelle que nous sommes des êtres humains, pas des machines produites en série : chacun porte un écosystème lié à une identité qui le rend unique et authentique.`
     ],
     covers: [
       { src: 'images/cover by martial/dydy-drill-tracklist.jpeg', alt: 'Dydy Drill — NU9VE' },
       { src: 'images/cover by martial/remise-en-forme-cover.jpeg', alt: 'Remise en Forme — NU9VE' }
+    ],
+    videos: [
+      { src: 'videos/remybeta-par-le-martien-237.mp4', alt: 'Remy Béta — filmé par Le Martien 237' }
     ]
   },
   izis: {
@@ -123,6 +127,9 @@ const artistes = {
       `Quand le bitume de Douala cherche sa voix, elle résonne depuis les ruelles de New-Bell. Remy Beta, artiste derrière le mouvement <strong>LA MANGUE NOIR</strong>, n'est pas là pour faire du surplace — il est là pour kicker le rap camerounais avec la précision d'un sniper et l'énergie mboa.`,
       `Artiste brut, il s'impose comme la voix du <strong>NEWBELLOIS GANGSTA</strong>. Loin des refrains lisses, Remy Beta livre une street-culture pure, rythmée par des punchlines lourdes et un égotrip aiguisé qui ne laisse aucune chance à la concurrence. De ses clips sombres et électriques comme <strong>Mon CV</strong> jusqu'aux ambiances nocturnes et froides de <strong>3h Du Matin</strong>, il découpe chaque prod avec la dalle de ceux qui veulent tout rafler.`,
       `Son premier projet majeur, <strong>NEWBELLOIS GANGSTA VOL1</strong>, pose les bases d'un empire musical en pleine expansion. Entre flows découpés à la machette et réalité de la rue, Remy Beta ne triche pas : il rappe le quotidien, la niaque et le respect qui s'arrache au micro.`
+    ],
+    videos: [
+      { src: 'videos/remybeta-par-le-martien-237.mp4', alt: 'Remy Béta — filmé par Le Martien 237' }
     ]
   }
 };
@@ -142,8 +149,15 @@ function openBioModal(id) {
   comm.style.display = a.communaute ? '' : 'none';
   document.getElementById('modal-bio').innerHTML = a.bio.map(p => `<p class="bio-modal-bio">${p}</p>`).join('');
   const coversEl = document.getElementById('modal-covers');
+  let mediaHtml = '';
   if (a.covers?.length) {
-    coversEl.innerHTML = `<p class="bio-modal-covers-title">Réalisations</p><div class="bio-modal-covers-grid">${a.covers.map(c => `<img src="${c.src}" alt="${c.alt}" title="${c.alt}">`).join('')}</div>`;
+    mediaHtml += `<p class="bio-modal-covers-title">Réalisations</p><div class="bio-modal-covers-grid">${a.covers.map(c => `<img src="${c.src}" alt="${c.alt}" title="${c.alt}">`).join('')}</div>`;
+  }
+  if (a.videos?.length) {
+    mediaHtml += `<p class="bio-modal-covers-title">Vidéo</p>${a.videos.map(v => `<figure class="bio-modal-video"><video src="${v.src}" controls playsinline preload="metadata"></video><figcaption>${v.alt}</figcaption></figure>`).join('')}`;
+  }
+  if (mediaHtml) {
+    coversEl.innerHTML = mediaHtml;
     coversEl.style.display = '';
   } else {
     coversEl.innerHTML = '';
@@ -153,6 +167,7 @@ function openBioModal(id) {
   document.body.style.overflow = 'hidden';
 }
 function closeBioModal() {
+  bioModal.querySelectorAll('video').forEach(v => v.pause());
   bioModal.classList.remove('open');
   document.body.style.overflow = '';
 }
