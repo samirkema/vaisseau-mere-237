@@ -4,14 +4,37 @@
     {
       "name": "site",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8237", "--directory", "apps/site"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8237",
+        "--directory",
+        "apps/site"
+      ],
       "port": 8237
     },
     {
       "name": "vaisseaumanga237",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "apps/vaisseaumanga237", "run", "dev"],
+      "runtimeArgs": [
+        "--prefix",
+        "apps/vaisseaumanga237",
+        "run",
+        "dev"
+      ],
       "port": 3000
+    },
+    {
+      "name": "manga",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8238",
+        "--directory",
+        "apps/manga"
+      ],
+      "port": 8238
     }
   ]
 }

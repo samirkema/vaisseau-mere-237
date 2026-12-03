@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture — Vaisseau Manga 237</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="reader-page">
+
+  <header class="header reader-bar">
+    <a href="./" class="back">← Livres</a>
+    <span class="reader-title" id="bar-title"></span>
+    <button class="btn btn-primary btn-small" id="bar-order" type="button" hidden>Commander</button>
+  </header>
+
+  <main id="book" hidden>
+    <section class="container book-head">
+      <img class="book-head-cover" id="cover" alt="">
+      <div>
+        <p class="label" id="meta"></p>
+        <h1 id="title"></h1>
+        <p class="lead" id="description"></p>
+        <div class="book-actions">
+          <a href="#lecture" class="btn btn-primary">Lire maintenant</a>
+          <button class="btn btn-ghost" id="head-order" type="button" hidden>Commander un exemplaire</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pages" id="lecture" aria-label="Pages du livre"></section>
+
+    <section class="container order" id="commander" hidden>
+      <p class="label">Exemplaire physique</p>
+      <h2>Commander <span id="order-title"></span></h2>
+      <p class="order-price"><strong id="price-eur"></strong> <span id="price-cfa"></span></p>
+      <ul class="specs" id="specs"></ul>
+      <div class="order-buttons">
+        <a href="#" id="order-whatsapp" class="btn btn-whatsapp" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+        <a href="#" id="order-email" class="btn btn-ghost">Commander par email</a>
+      </div>
+      <p class="order-note">Nous vous répondons avec les modalités de livraison et de paiement.</p>
+    </section>
+  </main>
+
+  <main class="container notfound" id="notfound" hidden>
+    <h1>Livre introuvable</h1>
+    <p class="lead">Ce livre n'existe pas ou n'est plus en ligne.</p>
+    <a href="./" class="btn btn-primary">Voir tous les livres</a>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Vaisseau Mère 237</p>
+  </footer>
+
+  <script src="books.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
