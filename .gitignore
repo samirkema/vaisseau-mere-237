@@ -24,9 +24,6 @@ coverage/
 # Vercel
 .vercel
 
-# Archive locale de l'ancienne app Next.js (déjà dans l'historique Git)
-apps/vaisseaumanga237.zip
-
 # Claude Code (local)
 .claude/settings.local.json
 
