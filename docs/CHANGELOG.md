@@ -5,6 +5,17 @@ dépôt : **`apps/site`** (vitrine statique) et **`apps/vaisseaumanga237`** (Nex
 
 ---
 
+## Version du 4 décembre 2026 — « page manga simple »
+
+- **Nouvelle page Vaisseau Manga** (`apps/site/manga/`) : livres lisibles
+  gratuitement, sans compte, et commande d'un exemplaire physique par
+  WhatsApp ou email. Servie avec le site vitrine.
+- Les liens « Manga » de l'accueil et du shop pointent vers `manga/`.
+- **Retrait de l'app Next.js `apps/vaisseaumanga237`** (code conservé dans
+  l'historique Git : `git log -- apps/vaisseaumanga237/`).
+
+---
+
 ## Version du 16 septembre 2026 — « fiche produit + nettoyage »
 
 - **Boutique** : fiche article dédiée (`produit.html`) avec carrousel photo à la

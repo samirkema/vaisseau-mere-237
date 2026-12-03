@@ -14,17 +14,6 @@
       "port": 8237
     },
     {
-      "name": "vaisseaumanga237",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": [
-        "--prefix",
-        "apps/vaisseaumanga237",
-        "run",
-        "dev"
-      ],
-      "port": 3000
-    },
-    {
       "name": "manga",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
