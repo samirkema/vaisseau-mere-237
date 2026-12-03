@@ -62,6 +62,16 @@
   $('meta').textContent = [b.author, b.year, b.pageCount ? `${b.pageCount} pages` : ''].filter(Boolean).join(' · ');
   const desc = $('description');
   if (b.description) desc.textContent = b.description; else desc.hidden = true;
+  const actions = document.querySelector('.book-actions');
+  (b.links || []).forEach((l) => {
+    const a = document.createElement('a');
+    a.className = 'btn btn-ghost';
+    a.href = l.url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = `${l.label} ↗`;
+    actions.appendChild(a);
+  });
   $('cover').src = b.cover || pagePath(b, 1);
   $('cover').alt = `Couverture — ${b.title}`;
 
