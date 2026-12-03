@@ -18,8 +18,6 @@
 //   priceEur / priceCfa : prix de l'exemplaire physique. Laisser '' pour
 //                 afficher « Prix sur demande » (la commande reste possible).
 //   specs       : caractéristiques de l'exemplaire physique ([] pour masquer).
-//   links       : liens externes affichés en boutons sur la fiche
-//                 ([{ label: 'Lire sur Wattpad', url: 'https://…' }], facultatif).
 
 window.VM_BOOKS = [
   {
@@ -47,9 +45,6 @@ window.VM_BOOKS = [
     priceEur: '',
     priceCfa: '',
     specs: [],
-    links: [
-      { label: 'Lire sur Wattpad', url: "https://www.wattpad.com/story/416635884-les-nouveaux-marchands-d%27antiquit%C3%A9s" },
-    ],
   },
   // Exemple :
   // {
