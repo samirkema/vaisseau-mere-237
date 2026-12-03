@@ -122,9 +122,9 @@ const artistes = {
     photo: '<img src="images/franklintogwe.jpg" alt="Franklin Togwe">',
     nom: 'Franklin Togwe',
     genre: 'Design Graphique · Identité Visuelle · Social Média · Cameroun',
-    communaute: 'TF GRAFIX',
+    communaute: null,
     bio: [
-      `Franklin Togwe est un designer graphiste basé à Yaoundé, à la tête du studio <strong>TF GRAFIX</strong>. Depuis près de trois ans, il accompagne marques, écoles, commerces et particuliers dans la création d'identités visuelles fortes et de supports de communication professionnels.`,
+      `Franklin Togwe est un designer graphiste basé à Yaoundé. Depuis près de trois ans, il accompagne marques, écoles, commerces et particuliers dans la création d'identités visuelles fortes et de supports de communication professionnels.`,
       `Son approche : allier créativité, précision technique et sens du détail pour transformer chaque idée en une création visuelle impactante. Packaging et étiquettes produits, logos, flyers, visuels pour les réseaux sociaux, retouche et traitement photo — il maîtrise toute la chaîne, de Photoshop et Illustrator à Lightroom et CapCut.`,
       `Campagnes de sensibilisation <strong>Octobre Rose</strong>, rentrées de centres de formation, lancements de services de mobile money ou affiches pour l'hôtellerie : son travail parle à un public large, avec des visuels lumineux, lisibles et calibrés pour capter l'attention.`
     ],
