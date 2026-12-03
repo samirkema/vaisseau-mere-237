@@ -405,6 +405,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .stream-btn.soundcloud:hover { background: #ff5500; border-color: #ff5500; color: white; }
 .stream-btn.instagram:hover { background: #E1306C; border-color: #E1306C; color: white; }
 .stream-btn.linkedin:hover { background: #0A66C2; border-color: #0A66C2; color: white; }
+.stream-btn.deviantart { font-family: var(--mono); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; }
+.stream-btn.deviantart:hover { background: #05CC47; border-color: #05CC47; color: #080808; }
 
 /* ===== ARTISTES VISUELS ===== */
 .visuels {

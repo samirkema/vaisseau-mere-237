@@ -118,6 +118,43 @@ const artistes = {
       `Izis s'illustre également par sa capacité à sublimer les univers de ses pairs lors de collaborations marquantes — notamment aux côtés de Dydy09 sur <strong>LOVE & STREET</strong> et <strong>COMPATIBLE</strong>, issu du projet Code Pin. Toujours en quête d'innovation et de renouvellement esthétique, sa détermination témoigne de sa volonté à repousser les frontières musicales.`
     ]
   },
+  franklin: {
+    photo: '<img src="images/franklintogwe.jpg" alt="Franklin Togwe">',
+    nom: 'Franklin Togwe',
+    genre: 'Design Graphique · Identité Visuelle · Social Média · Cameroun',
+    communaute: 'TF GRAFIX',
+    bio: [
+      `Franklin Togwe est un designer graphiste basé à Yaoundé, à la tête du studio <strong>TF GRAFIX</strong>. Depuis près de trois ans, il accompagne marques, écoles, commerces et particuliers dans la création d'identités visuelles fortes et de supports de communication professionnels.`,
+      `Son approche : allier créativité, précision technique et sens du détail pour transformer chaque idée en une création visuelle impactante. Packaging et étiquettes produits, logos, flyers, visuels pour les réseaux sociaux, retouche et traitement photo — il maîtrise toute la chaîne, de Photoshop et Illustrator à Lightroom et CapCut.`,
+      `Campagnes de sensibilisation <strong>Octobre Rose</strong>, rentrées de centres de formation, lancements de services de mobile money ou affiches pour l'hôtellerie : son travail parle à un public large, avec des visuels lumineux, lisibles et calibrés pour capter l'attention.`
+    ],
+    covers: [
+      { src: 'images/visuels/franklin/octobre-rose.jpg', alt: 'Octobre Rose 2026 — Social média' },
+      { src: 'images/visuels/franklin/skincare.jpg', alt: 'Beauty Skincare — Social média' },
+      { src: 'images/visuels/franklin/emoney.jpg', alt: 'E-Money — Social média' },
+      { src: 'images/visuels/franklin/rentree.jpg', alt: 'Rentrée — Flyer' },
+      { src: 'images/visuels/franklin/genesis.jpg', alt: 'Genesis Hôtellerie — Flyer' }
+    ]
+  },
+  ismail: {
+    photo: '<img src="images/ismailali.jpg" alt="Ismaïl Ali">',
+    nom: 'Ismaïl Ali',
+    genre: 'Illustration · Peinture Digitale · Manga · Inde',
+    communaute: 'CRISPYARTO',
+    bio: [
+      `Derrière l'alias <strong>CRISPYARTO</strong> se cache Ismaïl Ali, illustrateur professionnel d'origine indienne, spécialisé en peinture digitale. Il fait partie de l'aventure <strong>Otakushop</strong> depuis ses tout débuts, il y a cinq ans, à l'époque où le studio réalisait encore des photomontages manga.`,
+      `Aujourd'hui, il est présent au sein de Vaisseau Mère, où il apporte ses talents de dessinateur à nos projets comme à vos commandes.`,
+      `Son travail se reconnaît à une touche picturale assumée : des coups de pinceau visibles, une lumière franche et des arrière-plans flous qui ramènent le regard sur le personnage. Il alterne fan art d'univers manga et comics — <strong>Jujutsu Kaisen</strong>, <strong>My Hero Academia</strong>, <strong>Naruto</strong>, <strong>Spider-Verse</strong> — et études d'observation (photo, anatomie, décor), une pratique régulière qui nourrit directement ses illustrations.`
+    ],
+    covers: [
+      { src: 'images/visuels/ismail/gojo.jpg', alt: 'Gojo Satoru — Fan art Jujutsu Kaisen' },
+      { src: 'images/visuels/ismail/itadori.jpg', alt: 'Itadori Yuji — Fan art Jujutsu Kaisen' },
+      { src: 'images/visuels/ismail/midoriya.jpg', alt: 'Izuku Midoriya — Fan art My Hero Academia' },
+      { src: 'images/visuels/ismail/obito.jpg', alt: 'Obito Uchiha — Fan art Naruto' },
+      { src: 'images/visuels/ismail/miles.jpg', alt: 'Miles Morales Study' },
+      { src: 'images/visuels/ismail/photostudy.jpg', alt: 'Photostudy #42' }
+    ]
+  },
   remybeta: {
     photo: '<img src="images/remybeta.jpg" alt="Remy Beta">',
     nom: 'Remy Beta',
