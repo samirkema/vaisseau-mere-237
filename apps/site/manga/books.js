@@ -35,7 +35,7 @@ window.VM_BOOKS = [
   },
   {
     id: 'time-smugglers',
-    title: 'Time Smugglers — Les nouveaux vendeurs d’antiquités',
+    title: 'Time Smugglers in the Making',
     author: '',
     year: '',
     description: "Chapitre 1. À la sortie d'une avant-première à Londres, Marie et Georges décident de flâner autour du cinéma… et leur soirée prend un tour inattendu.",
